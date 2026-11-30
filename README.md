@@ -29,6 +29,15 @@ A sample application showcasing the features and integration of **SR66NSLayoutCo
 
 For documentation of the package **SR66NSLayoutConstraint**, go to [https://github.com/harrisonkong/SR66NSLayoutConstraint](https://github.com/harrisonkong/SR66NSLayoutConstraint)
 
+## macOS Download
+
+A signed and notarized **macOS** application is available
+for immediate use without installing Xcode.
+
+[Download for macOS](https://github.com/harrisonkong/SR66NSLayoutConstraintDemo/releases/latest/download/macOS.zip)
+
+Extract the ZIP file and launch the application.
+
 ## HOW TO INSTALL IT
 
 1. Clone this repository.

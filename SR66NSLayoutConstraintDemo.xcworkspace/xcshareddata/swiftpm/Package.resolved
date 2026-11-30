@@ -1,12 +1,12 @@
 {
-  "originHash" : "e2128505b3db67c8d5bb8d7accf6df7e903bd6ef2edfd19770715b5434cd224d",
+  "originHash" : "709050acb316ffa86759f64b11b2dc3fe24283b08b84f283d23e1adcfd86a58e",
   "pins" : [
     {
       "identity" : "sr66nslayoutconstraint",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/harrisonkong/SR66NSLayoutConstraint",
       "state" : {
-        "revision" : "8b766653eea949221fcfb90296374f5ad3de07fa",
+        "revision" : "8eadcc62fa2a7afb4560fbea7617b5d0f60d3b13",
         "version" : "1.0.0"
       }
     },
@@ -15,7 +15,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/harrisonkong/SR66UIDeviceUtilities",
       "state" : {
-        "revision" : "769d5c466457415e44cdcbf7e6e22d1478013aba",
+        "revision" : "4eac6d649baa27e57bb2f395521c19e693c01a9a",
         "version" : "1.0.0"
       }
     },
@@ -24,7 +24,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/harrisonkong/SR66UIViewLengthCalculationBasis",
       "state" : {
-        "revision" : "a8c1f50e11b3d1700c31e0e780cdea077f74e5cb",
+        "revision" : "25823e9cc06363e32b5ee720ea7574711633b1af",
         "version" : "1.0.0"
       }
     }
