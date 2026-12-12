@@ -41,8 +41,8 @@
                                     <action selector="fullScreenButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="nBZ-2U-hxo"/>
                                 </connections>
                             </button>
-                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ssy-O6-zKp">
-                                <rect key="frame" x="121" y="814" width="154" height="57"/>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ssy-O6-zKp">
+                                <rect key="frame" x="181.5" y="672" width="51" height="22"/>
                                 <color key="backgroundColor" systemColor="systemIndigoColor"/>
                                 <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <state key="normal" title="Info" image="info.circle.fill" catalog="system"/>
@@ -63,15 +63,15 @@
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                                 <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
                                             </textView>
-                                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" editable="NO" text="Orange's Aspect Ratio = 1:1" textAlignment="center" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nzA-cY-1ZH" userLabel="Bottom Text View">
-                                                <rect key="frame" x="59.5" y="458" width="505" height="156"/>
+                                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" misplaced="YES" editable="NO" text="Orange's Aspect Ratio = 1:1" textAlignment="center" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nzA-cY-1ZH" userLabel="Bottom Text View">
+                                                <rect key="frame" x="18" y="82" width="264" height="142"/>
                                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                                 <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
                                             </textView>
-                                            <textView hidden="YES" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" editable="NO" text="Programmatic Constraints:  Button's Height set to 40. Width set to 50% of the width of the pink view." textAlignment="center" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="plr-wT-Bhb" userLabel="Popup Text View">
-                                                <rect key="frame" x="59" y="145" width="197" height="263"/>
+                                            <textView hidden="YES" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" misplaced="YES" editable="NO" text="Programmatic Constraints:  Button's Height set to 40. Width set to 50% of the width of the pink view." textAlignment="center" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="plr-wT-Bhb" userLabel="Popup Text View">
+                                                <rect key="frame" x="50" y="74" width="232" height="316"/>
                                                 <color key="backgroundColor" systemColor="systemIndigoColor"/>
                                                 <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="16"/>
@@ -81,14 +81,14 @@
                                         <color key="backgroundColor" systemColor="systemOrangeColor"/>
                                         <constraints>
                                             <constraint firstItem="14d-gi-fBr" firstAttribute="height" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="0.9" id="Cae-3N-Avt"/>
-                                            <constraint firstItem="nzA-cY-1ZH" firstAttribute="height" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="0.25" id="DgI-Vf-K8k"/>
+                                            <constraint firstItem="nzA-cY-1ZH" firstAttribute="height" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="0.25" id="DgI-Vf-K8k" userLabel="Bottom Text View.height = 0.25 × Orange View.height"/>
                                             <constraint firstItem="nzA-cY-1ZH" firstAttribute="width" secondItem="14d-gi-fBr" secondAttribute="width" multiplier="0.9" id="Voq-20-NtB"/>
                                             <constraint firstItem="14d-gi-fBr" firstAttribute="width" secondItem="cQP-Gz-MZL" secondAttribute="width" multiplier="0.9" id="X4N-3V-4HT"/>
-                                            <constraint firstItem="plr-wT-Bhb" firstAttribute="height" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="0.8" constant="-11.400000000000034" id="aKE-CS-YfM"/>
+                                            <constraint firstItem="plr-wT-Bhb" firstAttribute="height" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="0.8" id="aKE-CS-YfM" userLabel="Popup Text View.height = 0.8 × Orange View.height"/>
                                             <constraint firstItem="14d-gi-fBr" firstAttribute="centerX" secondItem="cQP-Gz-MZL" secondAttribute="centerX" id="aRz-pT-cvg"/>
                                             <constraint firstItem="14d-gi-fBr" firstAttribute="top" secondItem="cQP-Gz-MZL" secondAttribute="top" constant="10" id="cE5-Za-JhT"/>
-                                            <constraint firstItem="nzA-cY-1ZH" firstAttribute="centerX" secondItem="cQP-Gz-MZL" secondAttribute="centerX" id="f65-ts-g1c"/>
-                                            <constraint firstAttribute="bottom" secondItem="nzA-cY-1ZH" secondAttribute="bottom" constant="10" id="lY0-ip-PTN"/>
+                                            <constraint firstItem="nzA-cY-1ZH" firstAttribute="centerX" secondItem="cQP-Gz-MZL" secondAttribute="centerX" id="f65-ts-g1c" userLabel="Bottom Text View.centerX = Orange View.centerX"/>
+                                            <constraint firstItem="nzA-cY-1ZH" firstAttribute="bottom" secondItem="cQP-Gz-MZL" secondAttribute="bottom" constant="-10" id="lY0-ip-PTN" userLabel="Bottom Text View.bottom = Oragne View.bottom - 10"/>
                                             <constraint firstAttribute="width" secondItem="cQP-Gz-MZL" secondAttribute="height" multiplier="1:1" id="vX1-NF-m7W"/>
                                         </constraints>
                                     </view>
@@ -120,8 +120,10 @@
                             <constraint firstItem="KoI-6Z-fEx" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="6EL-IZ-bmZ"/>
                             <constraint firstItem="Zce-Zq-03E" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="6P4-rw-JMk"/>
                             <constraint firstItem="ssy-O6-zKp" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="BoI-T8-CRz"/>
+                            <constraint firstItem="plr-wT-Bhb" firstAttribute="leading" secondItem="ssy-O6-zKp" secondAttribute="leading" id="Daz-m7-yG2"/>
                             <constraint firstItem="DdP-vh-GHF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Fcb-9e-7q3"/>
                             <constraint firstItem="Zce-Zq-03E" firstAttribute="top" secondItem="sU2-q9-mRR" secondAttribute="bottom" constant="10" id="GaR-JL-Qqz"/>
+                            <constraint firstItem="plr-wT-Bhb" firstAttribute="width" secondItem="ssy-O6-zKp" secondAttribute="width" multiplier="1.4" id="LzN-FZ-ISU"/>
                             <constraint firstItem="ssy-O6-zKp" firstAttribute="top" secondItem="kn8-BH-Evw" secondAttribute="bottom" constant="10" id="Mas-1k-WDo"/>
                             <constraint firstItem="DdP-vh-GHF" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="OwR-LS-Z5W"/>
                             <constraint firstItem="KoI-6Z-fEx" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.5" id="R4I-Fz-Ajh">
@@ -165,10 +167,16 @@
                                 </userDefinedRuntimeAttributes>
                             </constraint>
                             <constraint firstItem="DdP-vh-GHF" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="l5S-dk-Hfu"/>
+                            <constraint firstItem="plr-wT-Bhb" firstAttribute="bottom" secondItem="ssy-O6-zKp" secondAttribute="top" constant="-20" id="qBn-E6-ESg"/>
                             <constraint firstItem="kn8-BH-Evw" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="qkJ-ac-Fqk" userLabel="Pink's Height = safe area height.centerX = centerX"/>
                             <constraint firstItem="sU2-q9-mRR" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="toE-JO-GQp"/>
                             <constraint firstItem="DdP-vh-GHF" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="z22-mB-Vje"/>
                         </constraints>
+                        <variation key="default">
+                            <mask key="subviews">
+                                <exclude reference="DdP-vh-GHF"/>
+                            </mask>
+                        </variation>
                     </view>
                     <connections>
                         <outlet property="infoButton" destination="ssy-O6-zKp" id="1T1-ez-2gs"/>
