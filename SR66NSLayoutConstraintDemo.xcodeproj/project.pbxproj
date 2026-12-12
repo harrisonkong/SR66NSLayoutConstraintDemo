@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7803637430CCC4BF00F071EA /* SR66NSLayoutConstraint in Frameworks */ = {isa = PBXBuildFile; productRef = 7803637330CCC4BF00F071EA /* SR66NSLayoutConstraint */; };
+		7803637730CCC66300F071EA /* SR66UIDeviceUtilities in Frameworks */ = {isa = PBXBuildFile; productRef = 7803637630CCC66300F071EA /* SR66UIDeviceUtilities */; };
+		7803638030CD26B500F071EA /* SR66NSLayoutConstraint in Frameworks */ = {isa = PBXBuildFile; productRef = 7803637F30CD26B500F071EA /* SR66NSLayoutConstraint */; };
 		780FBBA530B5DDFB000D83F4 /* SR66UIDeviceUtilities in Frameworks */ = {isa = PBXBuildFile; productRef = 780FBBA430B5DDFB000D83F4 /* SR66UIDeviceUtilities */; };
 		780FBBA830B5DE06000D83F4 /* SR66NSLayoutConstraint in Frameworks */ = {isa = PBXBuildFile; productRef = 780FBBA730B5DE06000D83F4 /* SR66NSLayoutConstraint */; };
 		780FBBAB30B5DE2B000D83F4 /* SR66UIViewLengthCalculationBasis in Frameworks */ = {isa = PBXBuildFile; productRef = 780FBBAA30B5DE2B000D83F4 /* SR66UIViewLengthCalculationBasis */; };
@@ -39,8 +42,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				789A670E30BA59F100A94B98 /* SR66UIDeviceUtilities in Frameworks */,
+				7803637730CCC66300F071EA /* SR66UIDeviceUtilities in Frameworks */,
 				780FBBA830B5DE06000D83F4 /* SR66NSLayoutConstraint in Frameworks */,
+				7803638030CD26B500F071EA /* SR66NSLayoutConstraint in Frameworks */,
 				780FBBA530B5DDFB000D83F4 /* SR66UIDeviceUtilities in Frameworks */,
+				7803637430CCC4BF00F071EA /* SR66NSLayoutConstraint in Frameworks */,
 				789A671430BA5A6100A94B98 /* SR66UIViewLengthCalculationBasis in Frameworks */,
 				789A671130BA5A1500A94B98 /* SR66NSLayoutConstraint in Frameworks */,
 				789A670B30BA599F00A94B98 /* SR66UIViewLengthCalculationBasis in Frameworks */,
@@ -126,9 +132,8 @@
 			);
 			mainGroup = C9BA94B223E59024009DED2A;
 			packageReferences = (
-				789A670C30BA59F100A94B98 /* XCRemoteSwiftPackageReference "SR66UIDeviceUtilities" */,
-				789A670F30BA5A1500A94B98 /* XCRemoteSwiftPackageReference "SR66NSLayoutConstraint" */,
 				789A671230BA5A6100A94B98 /* XCRemoteSwiftPackageReference "SR66UIViewLengthCalculationBasis" */,
+				7803637E30CD26B500F071EA /* XCRemoteSwiftPackageReference "SR66NSLayoutConstraint" */,
 			);
 			productRefGroup = C9BA94BC23E59025009DED2A /* Products */;
 			projectDirPath = "";
@@ -319,6 +324,8 @@
 				PRODUCT_NAME = SR66NSLCDemo;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -344,6 +351,8 @@
 				PRODUCT_NAME = SR66NSLCDemo;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -373,6 +382,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		7803637E30CD26B500F071EA /* XCRemoteSwiftPackageReference "SR66NSLayoutConstraint" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/harrisonkong/SR66NSLayoutConstraint";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
 		789A670C30BA59F100A94B98 /* XCRemoteSwiftPackageReference "SR66UIDeviceUtilities" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/harrisonkong/SR66UIDeviceUtilities";
@@ -400,6 +417,19 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		7803637330CCC4BF00F071EA /* SR66NSLayoutConstraint */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SR66NSLayoutConstraint;
+		};
+		7803637630CCC66300F071EA /* SR66UIDeviceUtilities */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SR66UIDeviceUtilities;
+		};
+		7803637F30CD26B500F071EA /* SR66NSLayoutConstraint */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7803637E30CD26B500F071EA /* XCRemoteSwiftPackageReference "SR66NSLayoutConstraint" */;
+			productName = SR66NSLayoutConstraint;
+		};
 		780FBBA430B5DDFB000D83F4 /* SR66UIDeviceUtilities */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = SR66UIDeviceUtilities;

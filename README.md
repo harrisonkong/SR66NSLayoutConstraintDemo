@@ -16,6 +16,7 @@
 | Version | Date | Description | Author |
 | :--- | :--- | :--- | :--- |
 | v1.0.0 | 2026-11-20 | Initial Swift Package Manager migration | @harrisonkong |
+| v1.1.0 | 2026-12-11 | Dependency update ||
 
 ## MINIMUM REQUIREMENTS
 
